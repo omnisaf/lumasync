@@ -50,6 +50,9 @@ def log(msg: str) -> None:
     print(time.strftime("%H:%M:%S"), msg, flush=True)
 
 
+
+STALL_TIMEOUT_S = 0.5  # seconds without audio before the engine ticks on silence
+
 class StageTimer:
     """Per-stage latency: running average and worst case over the last ~2 s."""
 
@@ -233,7 +236,11 @@ class Engine:
         silence = np.zeros(BLOCK_SIZE, dtype=np.float32)
         while not self._stop.is_set():
             try:
-                samples, t_cap = self.q.get(timeout=BLOCK_MS / 1000 * 1.5)
+                # Audio callbacks arrive in uneven bursts (CoreAudio often delivers 2 blocks back to
+                # back, then a gap). A short timeout here inserted fake silence blocks, which
+                # stretched the timeline ~8 % (BPM read 118 instead of 128, slow recognition).
+                # So only fill with silence after a real stall.
+                samples, t_cap = self.q.get(timeout=STALL_TIMEOUT_S)
             except queue.Empty:  # source stalled or died: keep the show ticking on silence
                 samples, t_cap = silence, time.perf_counter()
             try:

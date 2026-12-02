@@ -28,6 +28,25 @@ The AI reads [AI-GUIDE.md](AI-GUIDE.md), catches you up, and walks you through y
 step at a time. Ask it anything: what the project is, what your module does, what a term means,
 what the template wants. You do **not** need to run the prototype to write your section.
 
+## The shared Word file is the real report
+
+The group writes the final report in **one shared Word file** (on OneDrive, linked in our group
+chat). It already has the title page, a rough abstract and introduction, the block diagram, and a
+section for each module with instructions in blue boxes.
+
+- **Your final text goes in the Word file.** Paste it into your own module section.
+- **The files in `draft/` are optional.** Use them if you like drafting with your AI in the repo.
+  The AI can help you write in either place.
+- **Citations:** the repo drafts use short keys like `[Bello2005]`. The Word file uses numbers
+  `[1]`, `[2]`. Keep a full IEEE entry for every source, so the numbers can be set at the end.
+
+## Questions about the template? Ask.
+
+If anything in the template is unclear, **ask**. Ask your AI, for example "What does the template
+want in part (3)?" or "What counts as a criterion for my module?" It has the full template text in
+[template/TEMPLATE-TEXT.md](template/TEMPLATE-TEXT.md) and explains each part with an example
+from our project. Or ask in the group chat. Asking is always better than guessing.
+
 ---
 
 ## What the report must contain
@@ -40,6 +59,13 @@ From the official template ([template/](template/)). Five parts:
 | **I. Introduction** | (1) project objectives, (2) the technical modules that meet them, (3) what Sections II and III contain | [draft/I-introduction.md](draft/I-introduction.md) | Sathvik drafts, everyone reviews |
 | **II. Literature review** — system part | A system block diagram, how the blocks work together, which module owns each block | [draft/II-0-system-overview.md](draft/II-0-system-overview.md) | Sathvik drafts, everyone reviews |
 | **II. Literature review** — one subsection per module | (1) objective, (2) specs / requirements, (3) methods reviewed from literature, (4) **comparison table (Table I style)**, (5) the method chosen and why | `draft/II-m<N>-*.md` | each module owner |
+
+**Two tables per module.** The template has one table: the comparison table (4). We added a
+second, small **requirements table** for part (2). It is **optional**: the template asks for the
+requirements, not for a table. Use the table, or write the requirements as sentences and delete it.
+The comparison table comes pre-filled with **candidate** methods and criteria, taken from your
+`MODULE.md` and decision records. They are a starting point. Check each one in real papers, then
+keep, drop or change it.
 | **III. Tasks, milestones, management** | Each owner's tasks, hours per task, who, status. A link to an online milestone tracker: % done per module and overall, plus each member's hours | [draft/III-tasks-milestones.md](draft/III-tasks-milestones.md) | each owner fills their rows |
 | References | IEEE style | [draft/references.md](draft/references.md) | everyone adds their own |
 

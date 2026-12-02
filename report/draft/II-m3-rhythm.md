@@ -7,7 +7,8 @@
 
 Which onset and beat-tracking method can follow the beat live, using only past audio, and predict the next beat early enough to hide the system's delay?
 
-This is a suggestion. Confirm it or change it with your AI in your first session. One question
+This is a suggestion. Not sure what any part of the template wants? Ask your AI or the group.
+Confirm the question or change it with your AI in your first session. One question
 is enough for this report. Everything else in your `MODULE.md` can wait for April.
 
 ## Where to start
@@ -32,6 +33,9 @@ is enough for this report. Everything else in your `MODULE.md` can wait for Apri
 TODO — two or three sentences. What this module does for the whole system, in plain words.
 
 ## (2) Specifications and requirements (ranked)
+
+**Optional table.** The template asks for the requirements, not for a table. Use the table, or
+write 4–5 ranked requirements as sentences.
 
 | Rank | Requirement | Target (number) | Why it matters for us | Source |
 |---|---|---|---|---|

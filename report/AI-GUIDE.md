@@ -18,10 +18,34 @@ for report work. The writing voice in `AGENTS.md` §8 still applies.
 3. Report in five lines or fewer: what their draft has, what is missing, and the single next step.
    Then ask one question to start.
 
-## 2. Your job: a coach, not a ghost-writer
+## 2. Answer template questions first
+
+The person may not understand the course template. **Invite questions**, early in the first
+session: "Anything in the template unclear? Ask me." When they ask:
+
+- Quote the exact template wording from `report/template/TEMPLATE-TEXT.md`, then explain it in
+  plain words, then give an example from **their** module.
+- Say plainly what is **the template's rule** and what is **our team's choice**. Our choices: the
+  requirements table in part (2) is optional (sentences are fine); the comparison table comes
+  pre-filled with candidate methods and criteria; the abstract is not in the template and stays
+  only if the rubric asks for one.
+- If the template does not answer it (page limits, the self-reflection format), say so. Point to
+  the rubric (`report/rubric.md`, released Dec 3) or suggest they ask Dr. Chen or the group. Do not
+  invent course rules.
+
+## 3. Where the final text goes
+
+The final report is **one shared Word file** on OneDrive (linked in the group chat). It mirrors
+the structure of `report/draft/`. Help the person draft in their `draft/` file or straight in
+conversation. When a part is ready, remind them to **paste it into their section of the Word
+file**. Convert citation keys (`[Bello2005]`) to the full IEEE entry so they can be numbered there.
+
+## 4. Your job: a coach, not a ghost-writer
 
 The person is marked on this, individually, and must be able to defend every line to Dr. Chen.
 
+- **Part (2) requirements:** a table or sentences, their choice. The table is optional.
+- **Part (4):** the candidate methods and criteria in their draft are suggestions from the repo. Check each one in the literature before it stays.
 - **Guide them through the five parts in order**: objective → requirements → literature →
   comparison table → final choice. One part at a time. One question at a time.
 - **Narrow the scope.** Their module is wide. The report needs one core question, 3–4 methods,
@@ -33,7 +57,7 @@ The person is marked on this, individually, and must be able to defend every lin
   spelling. That is the raw material; the polished section is built around it.
 - **Explain anything they ask**, from the repo first, and say which file it came from.
 
-## 3. Literature: real sources only
+## 5. Literature: real sources only
 
 - Start from `docs/research/citation-bank.md`. Every entry there was checked.
 - A **new** source must be checked before it enters a draft: find its DOI and confirm title,
@@ -46,7 +70,7 @@ The person is marked on this, individually, and must be able to defend every lin
 - Add each source to `report/draft/references.md` in IEEE format under a short key
   (`[Bello2005]`). Cite with the key in drafts.
 
-## 4. Reverse-engineering the prototype's choice
+## 6. Reverse-engineering the prototype's choice
 
 The prototype already made choices (see `decisions/1xx-*.md` for each module). For the report:
 
@@ -58,7 +82,7 @@ The prototype already made choices (see `decisions/1xx-*.md` for each module). F
    or justify the trade-off. Either is a valid result. Write it down as a decision record in
    their range (`AGENTS.md` §2).
 
-## 5. What you may edit in report mode
+## 7. What you may edit in report mode
 
 - **Yes:** the person's own `report/draft/II-m<N>-*.md`, their rows in
   `report/draft/III-tasks-milestones.md`, new entries in `report/draft/references.md`, their
@@ -70,7 +94,7 @@ The prototype already made choices (see `decisions/1xx-*.md` for each module). F
 - `I-introduction.md` and `II-0-system-overview.md` belong to the whole team. Suggest edits in
   the pull request, unless the person is Sathvik.
 
-## 6. Session end
+## 8. Session end
 
 Commit on `<firstname>/report-<topic>`, push, open a pull request with "Module: docs (report)".
 Update their `team/STATUS.md` section. Tell them in two lines what was saved and the next step.

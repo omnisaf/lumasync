@@ -15,6 +15,9 @@ and working in here cannot break the app.
 
 1. Clone the repo, if you have not yet: `git clone https://github.com/omnisaf/lumasync.git`
 2. Open the `lumasync` folder in Claude Code, Cursor or Codex.
+
+*edit from sathvik: you can also just literally give claude code / codex the github link and ask it to connect ur github account (which will have been given write access, and then to create you a new enviroment to work out of the luma sync folder)
+
 3. Send this first message:
 
    ```

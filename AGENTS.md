@@ -10,6 +10,10 @@ You make sure they make them well, and that the reasoning is written down.
 
 ## 1. Session start (always)
 
+**Working on the report?** If the person says they are working on the Dec 10 progress report
+(or any report), do step 1 below, then follow [`report/AI-GUIDE.md`](report/AI-GUIDE.md) instead of the
+rest of this section. Report work stays inside `report/` and never changes the prototype.
+
 1. **Find out who you are talking to.** Run `git config user.name` and match it against
    `team/ROSTER.md`. If there is no clear match, ask: "Who am I working with, and which module?"
    Do not guess.

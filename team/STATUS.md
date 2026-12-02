@@ -10,6 +10,10 @@ a merge conflict in this file, keep both sides.
 
 ## Current focus & conflicts
 
+- **2026-12-01** · **Dec 10 report:** `report/` set up. Everyone: open the repo in your AI and say
+  "I'm <name>, I own module <N>. I'm working on the Dec 10 report. Guide me." Rubric comes Dec 3.
+- **2026-12-01** · First DMX test at Resonnce: the cable drives the rig. Rig is smaller now (4 pars +
+  2 blinder boxes). Open issues in `docs/RIG-TESTS.md`.
 - **2026-11-08** · Repo set up; first shown to the team on Nov 9. The prototype runs end to end as a first draft built
   for the team. Each module's real work starts now.
 - **2026-11-09** · Research from Drive added to M1, M3 and M5 (`lumasync/m*/research/`). Each

@@ -5,6 +5,8 @@ A laptop listens to the music and runs real stage lights by itself, so a small v
 McMaster ELECENG 4OI6 capstone · Group 2 · supervised by Dr. Chen · Fall 2026 to April 2027.
 
 > **New here? Start at [docs/ONBOARDING.md](docs/ONBOARDING.md).**
+>
+> **Writing the Dec 10 progress report? Start at [report/README.md](report/README.md).**
 
 ## The big idea
 
@@ -87,6 +89,7 @@ Owners are confirmed in [team/ROSTER.md](team/ROSTER.md). How the pieces connect
 | `docs/` | Vision, architecture, hardware, research, setup, onboarding. |
 | `docs/research/` | The full research notes with every source. |
 | `decisions/` | Decision records: what we chose, the options, and why. |
+| `report/` | The Dec 10 progress report: drafts, guides, the course template. Separate from the code. |
 | `team/STATUS.md` | The shared status board. What each person is doing, next, and blocked on. |
 | `team/ROSTER.md` | Who owns which module. |
 | `AGENTS.md` | Instructions for the AI assistant (Codex reads it; Claude Code reads it through `CLAUDE.md`). |
